@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 TKJ | Official Class</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #050b18;
+  color: white;
+}
+
+header {
+  background: #081629;
+  border-bottom: 1px solid #123b60;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #28bfff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #28bfff;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at center, #103c65 0%, #07172b 45%, #050b18 80%);
+}
+
+.hero small {
+  color: #28bfff;
+  letter-spacing: 4px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 12vw, 95px);
+  margin: 20px 0;
+  color: #38c8ff;
+  text-shadow: 0 0 25px #008cff;
+}
+
+.hero p {
+  color: #b8c9dc;
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  background: #009dff;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-title {
+  color: #36bdff;
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.desc {
+  color: #aabbd0;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0b1b30;
+  border: 1px solid #17456c;
+  border-radius: 14px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #28bfff;
+  box-shadow: 0 0 18px #087dc544;
+}
+
+.card h3 {
+  color: #36bdff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #c3d2e2;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.gallery div {
+  min-height: 140px;
+  background: linear-gradient(135deg, #103b60, #081629);
+  border: 1px solid #17608d;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: #9edfff;
+}
+
+.announcement {
+  background: #0b1b30;
+  border-left: 4px solid #28bfff;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 650px;
+  margin: auto;
+  text-align: left;
+}
+
+footer {
+  background: #081629;
+  border-top: 1px solid #17456c;
+  padding: 25px;
+  text-align: center;
+  color: #9aafc5;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 6px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">10 TKJ.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#struktur">Struktur</a>
+    <a href="#galeri">Galeri</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <small>WELCOME TO OUR CLASS</small>
+  <h1>10 TKJ</h1>
+  <p>
+    One Class, One Family, One Future.
+    Bersama membangun kreativitas,
+    teknologi, dan masa depan.
+  </p>
+  <a href="#about" class="btn">Explore Our Class</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">ABOUT OUR CLASS</h2>
+  <p class="desc">
+    Selamat datang di website resmi kelas 10 TKJ.
+    Tempat berbagi informasi, kreativitas,
+    dokumentasi, dan kenangan bersama.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Our Identity</h3>
+      <p>Kelas 10 Teknik Komputer dan Jaringan.</p>
+    </div>
+
+    <div class="card">
+      <h3>Our Vision</h3>
+      <p>Menjadi generasi kreatif, disiplin, dan inovatif.</p>
+    </div>
+
+    <div class="card">
+      <h3>Our Motto</h3>
+      <p>Sukses selalu</p>
+    </div>
+  </div>
+</section>
+
+<section id="struktur">
+  <h2 class="section-title">CLASS ORGANIZATION</h2>
+  <p class="desc">Struktur organisasi kelas 10 TKJ.</p>
+  
+  <div class="cards">
+    <div class="card">
+      <h3>Wali Kelas</h3>
+      <p>Pak syauqi</p>
+    </div>
+
+    <div class="card">
+      <h3>Ketua Kelas</h3>
+      <p>Dikky</p>
+    </div>
+
+    <div class="card">
+      <h3>Wakil Ketua</h3>
+      <p>Anhari</p>
+    </div>
+
+    <div class="card">
+      <h3>Sekretaris</h3>
+      <p>Dillah</p>
+      <p>Kania</p>
+    </div>
+
+    <div class="card">
+      <h3>Bendahara</h3>
+      <p>Layl</p>
+    </div>
+    
+    <div class="card">
+       <h3>Keamanan</h3>
+       <p>Sofyan</p>
+       <p>Andika</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeri">
+  <h2 class="section-title">OUR GALLERY</h2>
+  <p class="desc">Dokumentasi kegiatan dan kenangan kelas.</p>
+
+  <div class="gallery">
+    
+    <button         onclick="window.location.href='https://www.tiktok.com/@_avantra_?_r=1&_t=ZS-9BrixeCPwUT'">
+      Tik Tok Resmi
+    </button>
+   
+    <button onclick="window.location.href='https://www.instagram.com/_avantra_?jplx=MW8wM2I4ejQzeGJlMA=='">
+      Intagram Resmi
+    </button>
+
+  <button onclick="window.location.href='https://drive.google.com/drive/folders/1RL_5KKJgdomKxxHFpYXIbkVqZA1QSuK-'">
+    Drive Resmi
+    </button>
+ 
+  </div>
+</section>
+
+<section id="info">
+  <h2 class="section-title">INFORMATION</h2>
+  <div>
+  <h4>JADWAL PELAJARAN</h4>
+     <h2>Senin:</h2>
+     <p>• Bimbingan dan Konseling</p>
+     <p>• Pendidikan Agama Islam</p>
+     <p>• Matematika</p>
+     <p>• Informatika</p>
+  </div>
+  
+  <div>
+  <h2>Selasa:</h2>
+     <p>• Seni Rupa</p>
+     <p>• Ilmu Pengetahuan Alam dan Sosial</p>
+     <p>• Bahasa Inggris</p>
+     <p>• Bahasa Arab</p>
+  </div>
+  
+  <div>
+  <h2>Rabu:</h2>
+     <p>• Pendidikan Agama Islam</p>
+     <p>• Dasar Disain Grafis</p>
+     <p>• Matematika</p>
+     <p>• Bahasa Inggris</p>
+  </div>
+  
+  <div>
+    <h2>Kamis:</h2>
+    <p>• Ilmu Pengetahuan Alam dan Sosial</p>
+    <p>• Prodas</p>
+    <p>• Sejarah</p>
+    <p>• PJOK</p>
+  </div>
+ 
+  <div>
+    <h2>Jum'at:</h2>
+    <p>• PPKN</p>
+    <p>• Bahasa Indonesei</p>
+  </div>
+  
+  <div>
+    <h2>Sabtu:</h2>
+    <p>•Dasar - Dasar Teknik Jaringan Komputer dan Telekomunikasi</p>
+    <p> Bahasa Indonesia</p>
+  </div>
+     
+  <div class="announcement">
+    <h3>Pengumuman Kelas</h3>
+    <p id="announcement">
+      Selamat datang di website kelas 10 TKJ!
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>©️ 2026 10 TKJ | Connecting The Future</p>
+  <p>Official Class Website</p>
+</footer>
+
+<script>
+  console.log("Website 10 TKJ berhasil dibuka!");
+
+  const links = document.querySelectorAll("nav a");
+
+  links.forEach(link => {
+    link.addEventListener("click", () => {
+      console.log("Membuka: " + link.textContent);
+    });
+  });
+</script>
+
+</body>
+</html>

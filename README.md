@@ -1,2 +1,8 @@
-# Class-avantra
-Website resmi class avantra
+# Visual Claude
+A touch-optimized code editor with AI assistance.
+
+## Features
+- Syntax Highlighting
+- File Management
+- AI Assistant
+- Mobile-first design
